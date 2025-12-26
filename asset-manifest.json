@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/worthit-app/static/css/main.e08b218e.css",
+    "main.js": "/worthit-app/static/js/main.cfa78a87.js",
+    "static/js/453.d647e742.chunk.js": "/worthit-app/static/js/453.d647e742.chunk.js",
+    "index.html": "/worthit-app/index.html",
+    "main.e08b218e.css.map": "/worthit-app/static/css/main.e08b218e.css.map",
+    "main.cfa78a87.js.map": "/worthit-app/static/js/main.cfa78a87.js.map",
+    "453.d647e742.chunk.js.map": "/worthit-app/static/js/453.d647e742.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e08b218e.css",
+    "static/js/main.cfa78a87.js"
+  ]
+}
